@@ -1,0 +1,215 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background: rgb(10, 10, 30);
+}
+
+.fon {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: url('https://fons.grizly.club/uploads/posts/2025-06/25/1750845316276.jpg') no-repeat center/cover;
+    opacity: 0.7;
+}
+
+.otkrytka {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 30px 20px;
+    position: relative;
+}
+
+.zag {
+    text-align: center;
+    font-size: 48px;
+    color: white;
+    text-shadow: 3px 3px rgb(255, 100, 100);
+    margin-bottom: 40px;
+    margin-top: 20px;
+}
+
+.tajmer-blok {
+    background: rgba(255, 255, 255, 0.2);
+    padding: 25px;
+    border-radius: 20px;
+    margin-bottom: 40px;
+    border: 2px solid gold;
+}
+
+.tajmer-podpis {
+    text-align: center;
+    font-size: 24px;
+    color: white;
+    margin-bottom: 25px;
+}
+
+.tajmer {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.tajmer-item {
+    background: rgba(0, 0, 0, 0.6);
+    border-radius: 15px;
+    padding: 15px 5px;
+    text-align: center;
+    border: 1px solid gold;
+}
+
+.tajmer-cifra {
+    display: block;
+    font-size: 48px;
+    font-weight: bold;
+    color: gold;
+}
+
+.tajmer-text {
+    display: block;
+    font-size: 16px;
+    color: white;
+    margin-top: 5px;
+}
+
+.elka-blok {
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 20px;
+    padding: 25px;
+    text-align: center;
+    margin-bottom: 30px;
+    border: 1px solid gold;
+}
+
+.elka {
+    width: 130px;
+    height: auto;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.elka:active {
+    transform: scale(0.95);
+}
+
+.elka-text {
+    margin-top: 15px;
+    color: white;
+    font-size: 18px;
+}
+
+.podarki-blok {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 20px;
+    padding: 25px;
+    margin-bottom: 30px;
+    border: 1px solid gold;
+}
+
+.podarok {
+    text-align: center;
+    cursor: pointer;
+    background: rgba(0, 0, 0, 0.3);
+    padding: 15px 5px;
+    border-radius: 15px;
+    transition: 0.2s;
+}
+
+.podarok:active {
+    transform: scale(0.95);
+}
+
+.podarok-ikona {
+    display: block;
+    font-size: 48px;
+    margin-bottom: 8px;
+}
+
+.podarok-nadpis {
+    color: white;
+    font-size: 14px;
+}
+
+.sneg-blok {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 20px;
+    padding: 25px;
+    margin-bottom: 30px;
+    border: 1px solid gold;
+}
+
+.sneg-btn {
+    background: gray;
+    color: white;
+    border: none;
+    padding: 12px;
+    font-size: 18px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.sneg-btn:hover {
+    opacity: 0.8;
+}
+
+.sneg-btn:active {
+    transform: scale(0.97);
+}
+
+.cvet-blok {
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 20px;
+    padding: 25px;
+    text-align: center;
+    border: 1px solid gold;
+}
+
+.cvet-text {
+    font-size: 32px;
+    font-weight: bold;
+    color: white;
+    margin-bottom: 20px;
+    transition: 0.2s;
+}
+
+.cvet-knopki {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    max-width: 300px;
+    margin: 0 auto;
+}
+
+.cvet-btn {
+    background: rgba(0, 0, 0, 0.5);
+    border: 2px solid gold;
+    font-size: 24px;
+    padding: 8px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.cvet-btn:hover {
+    background: rgba(255, 255, 255, 0.3);
+}
+
+.cvet-btn:active {
+    transform: scale(0.95);
+}
+
+.podval {
+    text-align: center;
+    color: white;
+    padding: 20px;
+    margin-top: 40px;
+    font-size: 16px;
+    opacity: 0.7;
+}
